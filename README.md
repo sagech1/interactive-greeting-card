@@ -2,6 +2,8 @@
 
 This project was originally designed as an interactive greeting card to send to loved ones, in which they enter their name to reveal a blooming ASCII bouquet with a message below. The version posted is my modified, recruitment-themed, edition in which recruiters enter my name to reveal the bouquet and message.
 
+**[Live Demo](https://sagech1.github.io/interactive-greeting-card/)**
+
 ## Features
 
 - Name verification (case-insensitive)

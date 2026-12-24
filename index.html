@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Interactive greeting card</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <!-- Opening screen and name input verification -->
+        <div id="openingScreen">
+            <h1> Interactive ASCII Greeting Card </h1>
+            <p id="authorCredit"> Recruitment Addition | Made by Sage Cole-Hamilton</p>
+            <p>Enter the name of your next hire:</p>
+            <input type="text" id="nameInput" placeholder="Enter first name">
+            <button onclick="openPage()">Open</button>
+        </div>
+        <!-- Bouquet animation and message -->
+        <div id="showFlowersHere">
+            <canvas id="flowerDrawing"></canvas>
+            <pre id="asciiOutput"></pre>
+            <p id="flowerMessage">I hope you liked my code, thank you for your time and consideration.</p>
+        </div>
+        <!-- Load website behaviour-->
+        <script src="script.js"> </script>
+    </body>
+</html>

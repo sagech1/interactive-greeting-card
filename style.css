@@ -1,0 +1,113 @@
+/* Overall page layout */
+body{
+    background-color: #18382e;
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+
+}
+
+/* Styling of messages */
+h1{
+    color: seashell;
+    font-size: 40px;
+    font-family: Courier New; 
+}
+
+#authorcredit {
+    font-size: 12px;
+    font-family: "Courier New", monospace;
+    opacity: 0.8;
+    margin-top: -15px;
+    margin-bottom: 35px;
+}
+
+p{
+    color: seashell;
+    font-size: 20px;
+    font-family: "Courier New", monospace;
+}
+
+#flowerMessage {
+    text-align: center;
+    width: 100%;
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    margin-top: 35px;
+    padding: 0 15px;
+    box-sizing: border-box;
+    opacity: 0;
+    transition: opacity 2s ease-in-out;
+}
+
+/* Screen visibility and alignemnt */
+#showFlowersHere{
+    display: none;
+    max-width: 100%;
+    min-width: 0;
+    width: 100%;
+    text-align: center;
+}
+
+#openingScreen{
+    text-align: center;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+/* Styling for input space and button */
+#nameInput{
+    border-radius: 12px;
+    padding: 12px 18px;
+    border: none;
+    background-color: seashell;
+    font-size: 16px;
+    width: 220px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+button{
+    border-radius: 12px;
+    padding: 12px 18px;
+    border: none;
+    background-color: seashell;
+    font-size: 16px;
+}
+
+/* Boutquet styling */
+#asciiOutput {
+    font-family: monospace;
+    font-size: 10px;
+    line-height: 6px;
+    margin: 0;
+    flex-shrink: 0;
+    transform-origin: bottom center;
+}
+
+/* Hide the canvas used for the image processing and conversion */
+#flowerDrawing {
+    display: none;
+}
+
+/* Defining motion and cycle length of swaying */
+@keyframes 
+sway {
+    0%, 100% {
+        transform: rotate(-3deg);
+    }
+    50% {
+        transform: rotate(3deg);
+    }
+}
+
+.swaying {
+    animation: sway 5s ease-in-out infinite;
+}
